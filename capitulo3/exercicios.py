@@ -1,0 +1,26 @@
+nomes = ['Ronaldinho jogador', 'Ronaldinho anão', 'Ronaldinho sósia',]
+print(f'{nomes[-1]} não poderá comparecer ao jantar')
+del nomes[2]
+nomes.append('Ronaldinho anão italiano')
+print(f'{nomes[2]} está convidado para o jantar de Ronaldos')
+print("Uma mesa de jantar maior foi encontrada")
+nomes.insert(0, 'Ronaldo')
+nomes.insert(0, 'Cristiano Ronaldo')
+nomes.append('Rona')
+print(f'{nomes[1]} está convidado pro jantar de Ronaldos')
+print(f'{nomes[0]} está convidado pro jantar de Ronaldos')
+print(f'{nomes[-1]} está convidado pro jantar de Ronaldos')
+print('Infelizmente a mesa n chegou a tempo e somente 2 convidados poderão comparecer ao jantar')
+tirar_convite = nomes.pop()
+print(f'{tirar_convite} infelizmente vc foi desconvidado')
+tirar_convite= nomes.pop()
+print(f'{tirar_convite} infelizmente vc foi desconvidado')
+tirar_convite= nomes.pop()
+print(f'{tirar_convite} infelizmente vc foi desconvidado')
+tirar_convite= nomes.pop()
+print(f'{tirar_convite} infelizmente vc foi desconvidado')
+print(f'{nomes[0]} vc ainda está convidado para o jantar')
+print(f'{nomes[1]} vc ainda está convidado para o jantar')
+del nomes[0]
+del nomes[0]
+print(nomes)
