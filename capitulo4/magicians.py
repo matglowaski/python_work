@@ -1,3 +1,4 @@
-magicos = ['Houdini', 'Mister M', 'Dynamo']
+magicos = ['houdini', 'mister m', 'dynamo']
 for magico in magicos:
-    print(magico)
+    print(f'{magico.title()}, esse truque me pegou de surpresa')
+    
